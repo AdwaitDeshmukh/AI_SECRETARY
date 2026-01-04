@@ -1,0 +1,4 @@
+1) created and activatied venv
+E:\AI_SECRETARY>python -m venv venv
+
+E:\AI_SECRETARY>venv\Scripts\activate
